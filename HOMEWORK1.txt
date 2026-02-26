@@ -1,0 +1,16 @@
+S1: BAŞLA
+S2: Kullanıcıya "Sayı girin:" mesajını yaz
+S3: sayi değişkenine kullanıcıdan gelen değeri oku
+S4: Eğer sayi < 0 ise
+      4.1 "Sıfırdan küçük sayıların faktöriyeli olmaz" yaz
+      4.2 DUR
+S5: Eğer sayi = 0 ise
+      5.1 "Faktöriyel = 1" yaz
+      5.2 DUR
+S6: carpim değişkenine 1 değerini ata
+S7: Eğer sayi > 1 ise aşağıdaki adımları tekrarla:
+      7.1 carpim = carpim * sayi
+      7.2 sayi = sayi - 1
+      7.3 Eğer sayi ≠ 1 ise 7.1 adımına geri dön
+S8: "Faktöriyel = " ve carpim değerini yaz
+S9:DUR
